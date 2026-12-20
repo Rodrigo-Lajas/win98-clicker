@@ -6,7 +6,7 @@ import ClickerWindow from './ClickerWindow'
 import SkillsWindow from './SkillsWindow'
 
 const DRAIN_AMOUNT = 1
-const DRAIN_INTERVAL = 2000
+const DRAIN_INTERVAL = 1000
 const DRAIN_REDUCTION = 500
 const BONUS_EVERY = 10
 
