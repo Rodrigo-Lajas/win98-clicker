@@ -1,0 +1,24 @@
+.clicker-points {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    padding: 6px;
+    background-color: #ffffff;
+    border: 2px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+}
+
+.clicker-button {
+    width: 100%;
+    padding: 16px;
+    font-size: 22px;
+    font-weight: bold;
+    background-color: #c0c0c0;
+    border: 2px solid;
+    border-color: #ffffff #404040 #404040 #ffffff;
+    cursor: pointer;
+}
+
+.clicker-button:active {
+    border-color: #404040 #ffffff #ffffff #404040;
+}

@@ -1,0 +1,39 @@
+.window {
+    position: absolute;
+    top: 80px;
+    left: 200px;
+    min-width: 280px;
+    background-color: #c0c0c0;
+    border: 2px solid;
+    border-color: #ffffff #404040 #404040 #ffffff;
+    padding: 3px;
+}
+
+.window-titlebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000080;
+    color: white;
+    font-weight: bold;
+    padding: 3px 4px;
+}
+
+.window-close {
+    width: 20px;
+    height: 18px;
+    line-height: 1;
+    font-weight: bold;
+    background-color: #c0c0c0;
+    border: 2px solid;
+    border-color: #ffffff #404040 #404040 #ffffff;
+    cursor: pointer;
+}
+
+.window-close:active {
+    border-color: #404040 #ffffff #ffffff #404040;
+}
+
+.window-content {
+    padding: 16px;
+}

@@ -1,0 +1,7 @@
+.clock {
+    margin-left: auto;
+    padding: 4px 12px;
+    font-size: 14px;
+    border: 2px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+}
